@@ -12,4 +12,4 @@ hello
 
 [hello](github.com/chenjun-bj/hello)
 
-[[hello|hello]]
+[[hello|hello-page-two]]
